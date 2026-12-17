@@ -1,6 +1,6 @@
 plugins {
     java
-    id("io.papermc.paperweight.userdev") version "2.0.0-beta.17" apply false
+    id("io.papermc.paperweight.userdev") version "2.0.0-beta.23" apply false
     id("com.gradleup.shadow") version "9.0.0-beta4"
 }
 
@@ -34,6 +34,6 @@ subprojects {
     else apply(plugin = "java")
 
     dependencies {
-        compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
+        compileOnly("io.papermc.paper:paper-api:26.4.build.+")
     }
 }

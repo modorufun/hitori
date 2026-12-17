@@ -97,7 +97,7 @@ public abstract class AbstractPaperBasedCommandsRegistryModifier implements Comm
     }
 
     private void event(ReloadableRegistrarEvent<Commands> event) {
-        CommandDispatcher<net.minecraft.commands.CommandSourceStack> vanillaDispatcher = MinecraftServer.getServer().getCommands().getDispatcher();
+        CommandDispatcher<net.minecraft.commands.CommandSourceStack> vanillaDispatcher = MinecraftServer.getServer().getCommands().upstreamDispatcher;
         for (CommandsModificationInfoImpl value : commandsModificationInfo.values()) {
             for (String literal : value.toUnregister) {
                 removeBrigadierCommands(vanillaDispatcher.getRoot(), literal);
